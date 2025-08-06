@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: "Robot de consulta Viabilidad"
+server:
+  servlet:
+    context-path: /
+  port: 8091
+
+
+cliente:
+  url_base: "https://estudios.alocredit.co"
+  password: "Cescode1"
+  usernameField: "email"
+  passwordField: "password"
+  dniField: "dni"
+  confirmdni: "confirmdni"
+  riesgo: "riesgo"
+  terms: "terms"
+  email: "ventas.credishopibague@gmail.com"
+  loginButton: "sign_in_submit"
